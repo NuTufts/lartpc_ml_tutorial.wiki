@@ -18,7 +18,8 @@ There are a couple of options to load the data into the co-lab notebook. (Or at 
 
 If you have a google drive account -- or are willing to set one up -- you can avoid copying the data to your local machine.  First, create a shortcut of the shared folder to your personal google drive. You may do this by right-clicking on the folder name near the top of the webpage. There should be an option to create a short-cut.
 
-![](https://raw.githubusercontent.com/NuTufts/lartpc_ml_tutorial/main/wiki_images/drive_shortcut_crop.png =200x)
+![](https://raw.githubusercontent.com/NuTufts/lartpc_ml_tutorial/main/wiki_images/drive_shortcut_crop.png)
+
 
 
 
