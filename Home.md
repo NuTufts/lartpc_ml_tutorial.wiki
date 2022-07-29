@@ -12,11 +12,13 @@ The notebook and data can be found at the following public [google drive folder]
 
 There are a couple of options to load the data into the co-lab notebook. (Or at least I know about -- if you have a more elegant solution, please let me know!)
 
-## Download the data to your local machine and then manually upload it to your instance.
+### Download the data to your local machine and then manually upload it to your instance.
 
-## Mount your google drive to the colab
+### Mount your google drive to the colab
 
 If you have a google drive account -- or are willing to set one up -- you can avoid copying the data to your local machine.  First, create a shortcut of the shared folder to your personal google drive. You may do this by right-clicking on the folder name near the top of the webpage. There should be an option to create a short-cut.
+
+![](https://raw.githubusercontent.com/NuTufts/lartpc_ml_tutorial/main/wiki_images/drive_shortcut_crop.png =200x)
 
 
 
